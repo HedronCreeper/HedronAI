@@ -9,7 +9,7 @@ const Hedron = (function () {
   let initialized = false;
 
   // Since dataset.json is in the SAME folder
-  const DATASET_URL = "https://cdn.jsdelivr.net/gh/HedronCreeper/HedronAI@main/dataset.json";
+  const DATASET_URL = "https://raw.githubusercontent.com/HedronCreeper/HedronAI/main/dataset.json";
 
   // CONFIG (tweak if you want)
   const TOP_K = 3;              // number of best matches to consider
