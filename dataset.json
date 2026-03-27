@@ -1,0 +1,4 @@
+[
+  { "input": "hi", "response": "Hello 👋" },
+  { "input": "how are you", "response": "I'm doing great 😄" }
+]
